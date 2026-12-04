@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Murodbek Mukhtorov</title>
+  <meta name="description" content="Software Engineering student at Sungkyunkwan University. Android apps, Telegram bots, and small games.">
+  <meta property="og:title" content="Murodbek Mukhtorov">
+  <meta property="og:description" content="Software Engineering student at Sungkyunkwan University. Android apps, Telegram bots, and small games.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mukhtorovmurodbek.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="#top">MM</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Software Engineering · Sungkyunkwan University</p>
+      <h1>Murodbek Mukhtorov</h1>
+      <p class="lead">I build small software that real people use every day: an Android app for a kindergarten in Tashkent, a family of Telegram bots, and a Tetris clone in C.</p>
+    </section>
+
+    <section id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About</h2>
+      <p>I'm a first-year Software Engineering student at Sungkyunkwan University in Suwon, South Korea. I like taking an everyday problem, deciding what the software should actually do, and then keeping it running once people depend on it.</p>
+      <p>Outside class I manage the purchasing finances of a small family business, which taught me to care about numbers that have to add up.</p>
+      <h3>Skills</h3>
+      <dl class="skills">
+        <dt>Programming</dt>
+        <dd>Python, C, C++ (intermediate) · Java, SQL, LaTeX (beginner)</dd>
+        <dt>Tools</dt>
+        <dd>Git, GitHub, Docker, Linux, PostgreSQL, Supabase, Railway, CMake, SDL2</dd>
+        <dt>Languages</dt>
+        <dd>Uzbek (native) · Russian, English (advanced) · Korean (beginner)</dd>
+      </dl>
+    </section>
+
+    <section id="education" aria-labelledby="education-h">
+      <h2 id="education-h">Education</h2>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Sungkyunkwan University</h3>
+          <span class="when">2026 – present</span>
+        </div>
+        <p class="sub">B.S. in Software Engineering · Suwon, South Korea</p>
+        <ul>
+          <li>First-semester scholarship for IELTS score (2026)</li>
+          <li>Courses include Open-Source Software Practice, Technical Writing, Introduction to Databases, and Programming for Engineers</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+
+      <article class="card">
+        <div class="entry-head">
+          <h3>Oltin Avlod</h3>
+          <span class="when">Summer 2026</span>
+        </div>
+        <p>Android app for a small private kindergarten in Tashkent. Attendance works offline and uploads when the phone finds a connection. Monthly bills are kept as closed statements, so a price change never re-bills an old month. Four user roles, checked in the app and again in the database. Interface in Uzbek (both alphabets), Russian and English.</p>
+        <p class="tags">Kotlin · Jetpack Compose · Supabase/Postgres</p>
+      </article>
+
+      <article class="card">
+        <div class="entry-head">
+          <h3>MumuBots</h3>
+          <span class="when">Summer 2026</span>
+        </div>
+        <p>Five Telegram bots sharing one Postgres database: sticker packs, file conversion, media downloading, anonymous message relays, and a private bot that watches the other four and reports their crashes. All answer in English, Uzbek and Russian. Built with an AI coding assistant; I designed the family and keep it running on Railway.</p>
+        <p class="tags">Python · Postgres · Railway</p>
+      </article>
+
+      <article class="card">
+        <div class="entry-head">
+          <h3>Tetris</h3>
+          <span class="when">Spring 2026</span>
+        </div>
+        <p>Semester project in C with SDL2. Added a flash before full lines clear, a leaderboard saved between runs, hard drop, and a block size the whole board scales from so the window fits different screens.</p>
+        <p class="tags">C · SDL2 · CMake</p>
+      </article>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <p>The best way to reach me is by email or on GitHub.</p>
+      <ul class="contact">
+        <li><a href="mailto:mukhtorovmurodbek@gmail.com">mukhtorovmurodbek@gmail.com</a></li>
+        <li><a href="https://github.com/MukhtorovMurodbek">github.com/MukhtorovMurodbek</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <p>© 2026 Murodbek Mukhtorov · Hand-written HTML and CSS, hosted on GitHub Pages.</p>
+  </footer>
+</body>
+</html>
