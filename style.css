@@ -99,3 +99,9 @@ h3 { font-size: 1.1rem; margin: 1.25rem 0 0.5rem; }
   margin-right: 6px;
   vertical-align: middle;
 }
+
+@media (prefers-color-scheme: dark) {
+  .contact .github-icon {
+    filter: brightness(0) invert(1);
+  }
+}
