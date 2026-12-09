@@ -91,3 +91,11 @@ h3 { font-size: 1.1rem; margin: 1.25rem 0 0.5rem; }
   .skills { grid-template-columns: 1fr; }
   .skills dd { margin-bottom: 0.5rem; }
 }
+
+.contact a img.contact-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  margin-right: 6px;
+  vertical-align: middle;
+}
