@@ -78,6 +78,7 @@ h3 { font-size: 1.1rem; margin: 1.25rem 0 0.5rem; }
 }
 .card p { margin: 0.6rem 0 0; }
 .tags { color: var(--muted); font-size: 0.9rem; }
+.links { font-size: 0.9rem; }
 
 .contact { list-style: none; padding: 0; }
 .contact li { margin: 0.3rem 0; }
